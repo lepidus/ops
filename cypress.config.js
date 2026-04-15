@@ -27,7 +27,7 @@ module.exports = defineConfig({
     }
   },
   watchForFileChanges: false,
-  defaultCommandTimeout: 500000,
+  defaultCommandTimeout: 10000,
   video: false,
   numTestsKeptInMemory: 0,
   e2e: {
